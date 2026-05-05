@@ -1,0 +1,24 @@
+info:
+  name: POST obras sociales
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3001/obras-sociales
+  body:
+    type: json
+    data: |-
+      {
+          "nombre": "PAMI",
+          "descripcion": "Obra social de abuelos",
+          "porcentaje_descuento": 10.5,
+          "es_particular": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
